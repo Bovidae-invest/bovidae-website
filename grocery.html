@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Grocery Shop – Bovidae Investments</title>
+<meta name="description" content="Fresh farm produce, pantry staples, dairy and beverages. Your one-stop grocery shop in Zimbabwe."/>
+<link rel="icon" href="assets/images/bovidae_logo.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<!-- PAGE HERO -->
+<div class="page-hero" style="background:linear-gradient(135deg,#0A1A05,#050E02)">
+  <img class="page-hero-bg" src="assets/images/slide_grocery.jpg" alt="" onerror="this.style.display='none'"/>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <p class="page-tag" style="color:var(--green2)">Grocery Shop</p>
+    <h1 class="page-title">Your One-Stop <span style="color:#8eddcc">Shop</span></h1>
+    <div class="page-divider" style="background:var(--green2)"></div>
+  </div>
+</div>
+
+<section class="section bg-green">
+  <div class="section-inner">
+
+    <!-- Wholesale banner -->
+    <div style="background:linear-gradient(135deg,rgba(45,90,27,.3),rgba(74,140,42,.1));border:1px solid rgba(74,140,42,.4);border-radius:10px;padding:24px;display:flex;gap:20px;align-items:center;margin-bottom:32px">
+      <span style="font-size:2.5rem;flex-shrink:0">🌾</span>
+      <div>
+        <div style="font-family:'Cinzel',serif;color:#8eddcc;font-size:1.1rem;font-weight:700;margin-bottom:6px">Wholesale &amp; Bulk Buying</div>
+        <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7;margin:0">Running a tuckshop or restaurant? We supply in bulk at discounted rates. Contact us for a wholesale price list.</p>
+      </div>
+    </div>
+
+    <!-- How to order hint -->
+    <div style="background:rgba(200,134,10,.06);border:1px solid rgba(200,134,10,.2);border-radius:6px;padding:12px 16px;display:flex;gap:12px;align-items:center;margin-bottom:28px">
+      <span style="font-size:1.3rem">👆</span>
+      <span style="font-size:.88rem;color:var(--text-muted)">Tap <strong style="color:var(--gold-light)">SELECT</strong> on products to build your order, then tap <strong style="color:var(--green2)">SUBMIT ORDER</strong> to send us your full list at once.</span>
+    </div>
+
+    <!-- CATEGORY FILTER -->
+    <p class="section-tag">Shop by Category</p>
+    <div class="filter-chips" id="filterChips">
+      <button class="filter-chip active" onclick="filterGrocery('All', this)">🛒 All</button>
+      <button class="filter-chip" onclick="filterGrocery('Vegetables', this)">🌽 Vegetables</button>
+      <button class="filter-chip" onclick="filterGrocery('Dairy', this)">🥚 Dairy &amp; Eggs</button>
+      <button class="filter-chip" onclick="filterGrocery('Pantry', this)">🛢️ Pantry</button>
+      <button class="filter-chip" onclick="filterGrocery('Beverages', this)">🍺 Beverages</button>
+      <button class="filter-chip" onclick="filterGrocery('Farm Fresh', this)">🌿 Farm Fresh</button>
+    </div>
+
+    <p id="filterCount" style="font-size:.85rem;color:var(--text-muted);margin-bottom:20px">All 8 products</p>
+
+    <!-- PRODUCTS GRID -->
+    <div class="grocery-grid" id="groceryGrid">
+
+      <div class="grocery-card" data-product-id="gr_g1" data-tags="Vegetables,Farm Fresh">
+        <div class="grocery-img-wrap">
+          <img src="assets/images/catalog/cat_sweet_potatoes.jpg" alt="Sweet Potatoes" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="grocery-img-fallback" style="display:none">🍠</div>
+          <span class="product-badge badge-green" style="top:8px;left:8px">Farm Fresh</span>
+          <div class="selected-badge" style="display:none;top:8px;left:8px">✓ SELECTED</div>
+          <div class="selected-overlay" style="display:none">✅</div>
+        </div>
+        <div class="grocery-body">
+          <div class="grocery-name">Sweet Potatoes</div>
+          <p class="grocery-desc">Fresh-dug sweet potatoes from our fields. Rich in natural sweetness — sold loose or in bags.</p>
+          <div class="grocery-footer">
+            <div class="grocery-price">$0.80 / kg</div>
+            <button class="select-btn green-btn" onclick="selectProduct('gr_g1','Sweet Potatoes','$0.80 / kg','Farm Produce','grocery')">SELECT</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grocery-card" data-product-id="gr_g2" data-tags="Vegetables,Farm Fresh">
+        <div class="grocery-img-wrap">
+          <img src="assets/images/catalog/cat_red_onions.jpg" alt="Red Onions" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="grocery-img-fallback" style="display:none">🧅</div>
+          <span class="product-badge badge-green" style="top:8px;left:8px">Farm Fresh</span>
+          <div class="selected-badge" style="display:none;top:8px;left:8px">✓ SELECTED</div>
+          <div class="selected-overlay" style="display:none">✅</div>
+        </div>
+        <div class="grocery-body">
+          <div class="grocery-name">Red Onions</div>
+          <p class="grocery-desc">Locally grown red onions, firm and full-flavoured. A kitchen essential in every Zimbabwean home.</p>
+          <div class="grocery-footer">
+            <div class="grocery-price">$0.90 / kg</div>
+            <button class="select-btn green-btn" onclick="selectProduct('gr_g2','Red Onions','$0.90 / kg','Farm Produce','grocery')">SELECT</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grocery-card" data-product-id="gr_g3" data-tags="Dairy">
+        <div class="grocery-img-wrap">
+          <img src="assets/images/catalog/cat_farm_eggs.jpg" alt="Farm Eggs" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="grocery-img-fallback" style="display:none">🥚</div>
+          <div class="selected-badge" style="display:none;top:8px;left:8px">✓ SELECTED</div>
+          <div class="selected-overlay" style="display:none">✅</div>
+        </div>
+        <div class="grocery-body">
+          <div class="grocery-name">Farm Eggs — Tray of 30</div>
+          <p class="grocery-desc">Free-range eggs from our own hens. Rich yolks, collected fresh daily. No preservatives.</p>
+          <div class="grocery-footer">
+            <div class="grocery-price">$4.50 / tray</div>
+            <button class="select-btn green-btn" onclick="selectProduct('gr_g3','Farm Eggs — Tray of 30','$4.50 / tray','30 Large Eggs','grocery')">SELECT</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grocery-card" data-product-id="gr_g4" data-tags="Pantry">
+        <div class="grocery-img-wrap">
+          <img src="assets/images/catalog/cat_roller_meal.jpg" alt="Roller Meal" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="grocery-img-fallback" style="display:none">🌽</div>
+          <div class="selected-badge" style="display:none;top:8px;left:8px">✓ SELECTED</div>
+          <div class="selected-overlay" style="display:none">✅</div>
+        </div>
+        <div class="grocery-body">
+          <div class="grocery-name">Roller Meal — 10 kg</div>
+          <p class="grocery-desc">Premium Zimbabwe roller meal for sadza. Stocked in 5 kg and 10 kg bags.</p>
+          <div class="grocery-footer">
+            <div class="grocery-price">$5.00 / 10 kg</div>
+            <button class="select-btn green-btn" onclick="selectProduct('gr_g4','Roller Meal — 10 kg','$5.00 / 10 kg','Pantry Staple','grocery')">SELECT</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grocery-card" data-product-id="gr_g5" data-tags="Pantry">
+        <div class="grocery-img-wrap">
+          <img src="assets/images/catalog/cat_cooking_oil.jpg" alt="Cooking Oil" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="grocery-img-fallback" style="display:none">🫙</div>
+          <div class="selected-badge" style="display:none;top:8px;left:8px">✓ SELECTED</div>
+          <div class="selected-overlay" style="display:none">✅</div>
+        </div>
+        <div class="grocery-body">
+          <div class="grocery-name">Cooking Oil — 2 L</div>
+          <p class="grocery-desc">Pure sunflower cooking oil, 2-litre bottles. Clear and light for all-purpose everyday cooking.</p>
+          <div class="grocery-footer">
+            <div class="grocery-price">$3.20 / 2 L</div>
+            <button class="select-btn green-btn" onclick="selectProduct('gr_g5','Cooking Oil — 2 L','$3.20 / 2 L','Pantry','grocery')">SELECT</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grocery-card" data-product-id="gr_g6" data-tags="Pantry">
+        <div class="grocery-img-wrap">
+          <img src="assets/images/catalog/cat_white_sugar.jpg" alt="White Sugar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="grocery-img-fallback" style="display:none">🧂</div>
+          <div class="selected-badge" style="display:none;top:8px;left:8px">✓ SELECTED</div>
+          <div class="selected-overlay" style="display:none">✅</div>
+        </div>
+        <div class="grocery-body">
+          <div class="grocery-name">White Sugar — 2 kg</div>
+          <p class="grocery-desc">Standard white sugar in 1 kg and 2 kg packs. Consistent stock for households and businesses.</p>
+          <div class="grocery-footer">
+            <div class="grocery-price">$2.00 / 2 kg</div>
+            <button class="select-btn green-btn" onclick="selectProduct('gr_g6','White Sugar — 2 kg','$2.00 / 2 kg','Pantry','grocery')">SELECT</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grocery-card" data-product-id="gr_g7" data-tags="Vegetables,Farm Fresh">
+        <div class="grocery-img-wrap">
+          <img src="assets/images/catalog/cat_tomatoes.jpg" alt="Tomatoes" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="grocery-img-fallback" style="display:none">🍅</div>
+          <span class="product-badge badge-green" style="top:8px;left:8px">Local</span>
+          <div class="selected-badge" style="display:none;top:8px;left:8px">✓ SELECTED</div>
+          <div class="selected-overlay" style="display:none">✅</div>
+        </div>
+        <div class="grocery-body">
+          <div class="grocery-name">Tomatoes</div>
+          <p class="grocery-desc">Ripe, locally grown tomatoes. Sold loose or per bucket. Perfect for sauces and relishes.</p>
+          <div class="grocery-footer">
+            <div class="grocery-price">$1.00 / kg</div>
+            <button class="select-btn green-btn" onclick="selectProduct('gr_g7','Tomatoes','$1.00 / kg','Fresh Produce','grocery')">SELECT</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grocery-card" data-product-id="gr_g8" data-tags="Beverages">
+        <div class="grocery-img-wrap">
+          <img src="assets/images/catalog/cat_cold_drinks.jpg" alt="Cold Drinks" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="grocery-img-fallback" style="display:none">🥤</div>
+          <div class="selected-badge" style="display:none;top:8px;left:8px">✓ SELECTED</div>
+          <div class="selected-overlay" style="display:none">✅</div>
+        </div>
+        <div class="grocery-body">
+          <div class="grocery-name">Cold Drinks — Assorted</div>
+          <p class="grocery-desc">Chilled soft drinks, juices and water. Wide range of local and imported beverages always in stock.</p>
+          <div class="grocery-footer">
+            <div class="grocery-price">$0.70 – $1.50</div>
+            <button class="select-btn green-btn" onclick="selectProduct('gr_g8','Cold Drinks — Assorted','$0.70 – $1.50','Per Can / Bottle','grocery')">SELECT</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- No results -->
+    <div id="noResults" style="display:none;text-align:center;padding:48px 20px">
+      <div style="font-size:3rem;margin-bottom:12px">🛒</div>
+      <p style="font-family:'Cinzel',serif;color:var(--text-muted);font-size:1rem">No products in this category</p>
+    </div>
+
+    <div class="note-banner green" style="margin-top:24px">
+      <span style="font-size:1.3rem">🌾</span>
+      <span>Wholesale &amp; bulk available. Running a tuckshop or catering business? <a href="contact.html" style="color:#8eddcc;font-weight:700">Contact us</a> for a wholesale price list on all grocery items.</span>
+    </div>
+
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+function filterGrocery(category, btn) {
+  // Update active chip
+  document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+  btn.classList.add('active');
+  // Filter cards
+  const cards = document.querySelectorAll('#groceryGrid .grocery-card');
+  let visible = 0;
+  cards.forEach(card => {
+    const tags = card.dataset.tags || '';
+    const show = category === 'All' || tags.includes(category);
+    card.style.display = show ? '' : 'none';
+    if (show) visible++;
+  });
+  document.getElementById('filterCount').textContent =
+    category === 'All' ? `All ${visible} products` : `${visible} product${visible === 1 ? '' : 's'} in ${category}`;
+  document.getElementById('noResults').style.display = visible === 0 ? 'block' : 'none';
+}
+</script>
+</body>
+</html>

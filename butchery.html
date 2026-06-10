@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Butchery – Bovidae Investments</title>
+<meta name="description" content="Fresh meat cuts daily — beef, goat, mutton and chicken. Farm-sourced, hygienically processed. Custom cuts and bulk orders welcome."/>
+<link rel="icon" href="assets/images/bovidae_logo.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<!-- PAGE HERO -->
+<div class="page-hero" style="background:linear-gradient(135deg,#2A0808,#0E0202)">
+  <img class="page-hero-bg" src="assets/images/slide_butchery.jpg" alt="" onerror="this.style.display='none'"/>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <p class="page-tag" style="color:var(--red-light)">Butchery</p>
+    <h1 class="page-title">Fresh Cuts, <span style="color:var(--red-light)">Every Day</span></h1>
+    <div class="page-divider" style="background:var(--red)"></div>
+  </div>
+</div>
+
+<section class="section bg-red">
+  <div class="section-inner">
+
+    <!-- Quality badges -->
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px">
+      <span class="quality-badge">🏆 Farm-Sourced</span>
+      <span class="quality-badge">✅ Hygienically Processed</span>
+      <span class="quality-badge">🔪 Custom Cuts</span>
+      <span class="quality-badge">📦 Bulk Orders</span>
+    </div>
+
+    <!-- BEEF -->
+    <div class="meat-category">
+      <div class="meat-cat-header">
+        <span style="font-size:1.3rem">🐄</span>
+        <span class="meat-cat-title" style="color:var(--red-light)">Beef</span>
+        <div class="meat-cat-line"></div>
+      </div>
+      <div class="meat-cards">
+
+        <div class="meat-card" style="border-color:rgba(139,26,26,.25)" data-product-id="bu_b1">
+          <div class="meat-card-img">
+            <img src="assets/images/catalog/cat_beef_rump.jpg" alt="Beef Rump" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="meat-card-img-fallback" style="display:none;background:#1A0505">🥩</div>
+            <div class="selected-overlay" style="display:none;background:rgba(74,140,42,.3)">✅</div>
+          </div>
+          <div class="meat-card-body">
+            <div class="meat-card-top">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px">
+                <div class="meat-card-name">Beef Rump Steak</div>
+                <span class="product-badge badge-red" style="position:static;margin-left:8px">Daily Fresh</span>
+                <span class="selected-badge" style="display:none;position:static;margin-left:8px">✓ SELECTED</span>
+              </div>
+              <div class="meat-card-desc">Tender, well-marbled rump cuts. Perfect for braaing, grilling or pan-frying. Sliced to preferred thickness.</div>
+            </div>
+            <div class="meat-card-footer">
+              <div><div class="meat-card-price" style="color:var(--red-light)">$6.50 / kg</div><div class="meat-card-price-note">Beef</div></div>
+              <button class="select-btn red-btn" onclick="selectProduct('bu_b1','Beef Rump Steak','$6.50 / kg','Beef','butchery')">SELECT</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="meat-card" style="border-color:rgba(139,26,26,.25)" data-product-id="bu_b2">
+          <div class="meat-card-img">
+            <img src="assets/images/catalog/cat_beef_brisket.jpg" alt="Beef Brisket" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="meat-card-img-fallback" style="display:none;background:#1A0505">🍖</div>
+            <div class="selected-overlay" style="display:none;background:rgba(74,140,42,.3)">✅</div>
+          </div>
+          <div class="meat-card-body">
+            <div class="meat-card-top">
+              <div class="meat-card-name" style="margin-bottom:4px">Beef Brisket</div>
+              <span class="selected-badge" style="display:none;margin-bottom:6px">✓ SELECTED</span>
+              <div class="meat-card-desc">Slow-cook favourite. Rich, deep flavour from grass-fed cattle. Ideal for stews, pots and slow-roasting.</div>
+            </div>
+            <div class="meat-card-footer">
+              <div><div class="meat-card-price" style="color:var(--red-light)">$5.00 / kg</div><div class="meat-card-price-note">Beef</div></div>
+              <button class="select-btn red-btn" onclick="selectProduct('bu_b2','Beef Brisket','$5.00 / kg','Beef','butchery')">SELECT</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="meat-card" style="border-color:rgba(139,26,26,.25)" data-product-id="bu_b3">
+          <div class="meat-card-img">
+            <img src="assets/images/catalog/cat_beef_mince.jpg" alt="Beef Mince" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="meat-card-img-fallback" style="display:none;background:#1A0505">🥩</div>
+            <div class="selected-overlay" style="display:none;background:rgba(74,140,42,.3)">✅</div>
+          </div>
+          <div class="meat-card-body">
+            <div class="meat-card-top">
+              <div class="meat-card-name" style="margin-bottom:4px">Beef Mince</div>
+              <span class="selected-badge" style="display:none;margin-bottom:6px">✓ SELECTED</span>
+              <div class="meat-card-desc">Freshly minced lean beef. Great for burgers, bolognese, cottage pie and Zimbabwean sadza dishes.</div>
+            </div>
+            <div class="meat-card-footer">
+              <div><div class="meat-card-price" style="color:var(--red-light)">$5.50 / kg</div><div class="meat-card-price-note">Beef</div></div>
+              <button class="select-btn red-btn" onclick="selectProduct('bu_b3','Beef Mince','$5.50 / kg','Beef','butchery')">SELECT</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="meat-card" style="border-color:rgba(139,26,26,.25)" data-product-id="bu_b4">
+          <div class="meat-card-img">
+            <img src="assets/images/catalog/cat_boerewors.jpg" alt="Boerewors" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="meat-card-img-fallback" style="display:none;background:#1A0505">🌭</div>
+            <div class="selected-overlay" style="display:none;background:rgba(74,140,42,.3)">✅</div>
+          </div>
+          <div class="meat-card-body">
+            <div class="meat-card-top">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px">
+                <div class="meat-card-name">Boerewors Sausage</div>
+                <span class="product-badge badge-red" style="position:static;margin-left:8px">Specialty</span>
+                <span class="selected-badge" style="display:none;position:static;margin-left:8px">✓ SELECTED</span>
+              </div>
+              <div class="meat-card-desc">Traditionally spiced beef boerewors. Handcrafted daily — a braai essential. Coil or link style available.</div>
+            </div>
+            <div class="meat-card-footer">
+              <div><div class="meat-card-price" style="color:var(--red-light)">$6.00 / kg</div><div class="meat-card-price-note">Beef / Pork Mix</div></div>
+              <button class="select-btn red-btn" onclick="selectProduct('bu_b4','Boerewors Sausage','$6.00 / kg','Beef / Pork Mix','butchery')">SELECT</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CHICKEN -->
+    <div class="meat-category">
+      <div class="meat-cat-header">
+        <span style="font-size:1.3rem">🍗</span>
+        <span class="meat-cat-title" style="color:#D4822A">Chicken</span>
+        <div class="meat-cat-line" style="background:rgba(212,130,42,.25)"></div>
+      </div>
+      <div class="meat-cards">
+
+        <div class="meat-card" style="border-color:rgba(212,130,42,.25)" data-product-id="bu_b5">
+          <div class="meat-card-img">
+            <img src="assets/images/catalog/cat_chicken_braai.jpg" alt="Chicken Braai Pack" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="meat-card-img-fallback" style="display:none;background:#1A0805">🍗</div>
+            <div class="selected-overlay" style="display:none;background:rgba(74,140,42,.3)">✅</div>
+          </div>
+          <div class="meat-card-body">
+            <div class="meat-card-top">
+              <div class="meat-card-name" style="margin-bottom:4px">Chicken Braai Pack</div>
+              <span class="selected-badge" style="display:none;margin-bottom:6px">✓ SELECTED</span>
+              <div class="meat-card-desc">Mixed chicken portions — thighs, drumsticks, wings. Perfect for braai. From our own free-range flock.</div>
+            </div>
+            <div class="meat-card-footer">
+              <div><div class="meat-card-price" style="color:#D4822A">$3.50 / kg</div><div class="meat-card-price-note">Chicken</div></div>
+              <button class="select-btn" style="color:#D4822A;border-color:#D4822A;background:transparent" onclick="selectProduct('bu_b5','Chicken Braai Pack','$3.50 / kg','Chicken','butchery')">SELECT</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="meat-card" style="border-color:rgba(212,130,42,.25)" data-product-id="bu_b6">
+          <div class="meat-card-img">
+            <img src="assets/images/catalog/cat_chicken_fillet.jpg" alt="Chicken Fillets" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="meat-card-img-fallback" style="display:none;background:#1A0805">🍗</div>
+            <div class="selected-overlay" style="display:none;background:rgba(74,140,42,.3)">✅</div>
+          </div>
+          <div class="meat-card-body">
+            <div class="meat-card-top">
+              <div class="meat-card-name" style="margin-bottom:4px">Chicken Breast Fillets</div>
+              <span class="selected-badge" style="display:none;margin-bottom:6px">✓ SELECTED</span>
+              <div class="meat-card-desc">Boneless skinless chicken breast fillets. Lean and versatile — great for restaurants and home cooking.</div>
+            </div>
+            <div class="meat-card-footer">
+              <div><div class="meat-card-price" style="color:#D4822A">$5.00 / kg</div><div class="meat-card-price-note">Chicken</div></div>
+              <button class="select-btn" style="color:#D4822A;border-color:#D4822A;background:transparent" onclick="selectProduct('bu_b6','Chicken Breast Fillets','$5.00 / kg','Chicken','butchery')">SELECT</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- GOAT & MUTTON -->
+    <div class="meat-category">
+      <div class="meat-cat-header">
+        <span style="font-size:1.3rem">🐐</span>
+        <span class="meat-cat-title" style="color:#B85C38">Goat &amp; Mutton</span>
+        <div class="meat-cat-line" style="background:rgba(184,92,56,.25)"></div>
+      </div>
+      <div class="meat-cards">
+
+        <div class="meat-card" style="border-color:rgba(184,92,56,.25)" data-product-id="bu_b7">
+          <div class="meat-card-img">
+            <img src="assets/images/catalog/cat_goat_chops.jpg" alt="Goat Chops" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="meat-card-img-fallback" style="display:none;background:#140A04">🐐</div>
+            <div class="selected-overlay" style="display:none;background:rgba(74,140,42,.3)">✅</div>
+          </div>
+          <div class="meat-card-body">
+            <div class="meat-card-top">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px">
+                <div class="meat-card-name">Goat Chops</div>
+                <span class="product-badge badge-red" style="position:static;margin-left:8px">Farm Special</span>
+                <span class="selected-badge" style="display:none;position:static;margin-left:8px">✓ SELECTED</span>
+              </div>
+              <div class="meat-card-desc">Freshly cut goat loin and rib chops. Flavourful and tender — a staple in Zimbabwean households and events.</div>
+            </div>
+            <div class="meat-card-footer">
+              <div><div class="meat-card-price" style="color:#B85C38">$5.50 / kg</div><div class="meat-card-price-note">Goat Meat</div></div>
+              <button class="select-btn" style="color:#B85C38;border-color:#B85C38;background:transparent" onclick="selectProduct('bu_b7','Goat Chops','$5.50 / kg','Goat Meat','butchery')">SELECT</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="meat-card" style="border-color:rgba(184,92,56,.25)" data-product-id="bu_b8">
+          <div class="meat-card-img">
+            <img src="assets/images/catalog/cat_mutton_leg.jpg" alt="Mutton Leg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="meat-card-img-fallback" style="display:none;background:#140A04">🍖</div>
+            <div class="selected-overlay" style="display:none;background:rgba(74,140,42,.3)">✅</div>
+          </div>
+          <div class="meat-card-body">
+            <div class="meat-card-top">
+              <div class="meat-card-name" style="margin-bottom:4px">Mutton Leg</div>
+              <span class="selected-badge" style="display:none;margin-bottom:6px">✓ SELECTED</span>
+              <div class="meat-card-desc">Whole or half mutton legs from Dorper sheep. Ideal for roasting, potjie or slow-cooking with aromatic spices.</div>
+            </div>
+            <div class="meat-card-footer">
+              <div><div class="meat-card-price" style="color:#B85C38">$6.00 / kg</div><div class="meat-card-price-note">Mutton</div></div>
+              <button class="select-btn" style="color:#B85C38;border-color:#B85C38;background:transparent" onclick="selectProduct('bu_b8','Mutton Leg','$6.00 / kg','Mutton','butchery')">SELECT</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="meat-card" style="border-color:rgba(139,58,58,.25)" data-product-id="bu_b9">
+          <div class="meat-card-img">
+            <img src="assets/images/catalog/cat_offal.jpg" alt="Offal" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="meat-card-img-fallback" style="display:none;background:#100404">🫀</div>
+            <div class="selected-overlay" style="display:none;background:rgba(74,140,42,.3)">✅</div>
+          </div>
+          <div class="meat-card-body">
+            <div class="meat-card-top">
+              <div class="meat-card-name" style="margin-bottom:4px">Offal — Mixed Pack</div>
+              <span class="selected-badge" style="display:none;margin-bottom:6px">✓ SELECTED</span>
+              <div class="meat-card-desc">Liver, kidneys, heart and tripe. Freshly cleaned and prepared daily for traditional Zimbabwean cooking.</div>
+            </div>
+            <div class="meat-card-footer">
+              <div><div class="meat-card-price" style="color:#8B3A3A">$2.50 / kg</div><div class="meat-card-price-note">Offal</div></div>
+              <button class="select-btn" style="color:#8B3A3A;border-color:#8B3A3A;background:transparent" onclick="selectProduct('bu_b9','Offal — Mixed Pack','$2.50 / kg','Offal','butchery')">SELECT</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Custom CTA -->
+    <div style="background:linear-gradient(135deg,rgba(139,26,26,.15),rgba(139,26,26,.05));border:1px solid rgba(139,26,26,.4);border-radius:10px;padding:32px;margin-top:20px">
+      <h3 style="font-family:'Cinzel',serif;color:var(--red-light);font-size:1.3rem;margin-bottom:12px">🔪 Custom Butchery Service</h3>
+      <p class="body-text" style="max-width:600px">Don't see what you need? We do custom butchery on request — whole carcass breakdown, specific cuts, and bulk packs for events &amp; restaurants. Minimum bulk order: 10 kg.</p>
+      <a href="contact.html" class="btn-red" style="margin-top:8px;display:inline-block">Order Custom Cuts</a>
+    </div>
+
+    <div class="note-banner red" style="margin-top:20px">
+      <span style="font-size:1.3rem">🔪</span>
+      <span>Select any products above and tap <strong style="color:var(--red-light)">SUBMIT ORDER</strong> to send us your full order list at once.</span>
+    </div>
+
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

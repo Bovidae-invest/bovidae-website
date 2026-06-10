@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Contact – Bovidae Investments</title>
+<meta name="description" content="Contact Bovidae Investments — phone, WhatsApp, email and enquiry form."/>
+<link rel="icon" href="assets/images/bovidae_logo.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<!-- PAGE HERO -->
+<div class="page-hero" style="background:linear-gradient(135deg,#1A1208,#0E0A02)">
+  <div class="page-hero-overlay" style="background:rgba(0,0,0,.4)"></div>
+  <div class="page-hero-content">
+    <p class="page-tag" style="color:var(--gold)">Get In Touch</p>
+    <h1 class="page-title">Contact <span style="color:var(--gold-light)">Bovidae Investments</span></h1>
+    <div class="page-divider" style="background:var(--gold)"></div>
+  </div>
+</div>
+
+<section class="section bg-dark2">
+  <div class="section-inner">
+    <div class="contact-grid">
+
+      <!-- LEFT: Contact details -->
+      <div>
+        <h3 style="font-family:'Cinzel',serif;font-size:1.2rem;color:var(--gold-light);margin-bottom:28px">We'd Love to Hear From You</h3>
+
+        <!-- Quick action buttons -->
+        <p class="section-tag" style="margin-bottom:14px">Quick Contact</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px">
+          <a href="tel:+263776448313" class="btn-outline" style="display:flex;align-items:center;gap:8px;padding:12px 20px">📞 Call Us</a>
+          <a href="https://wa.me/263776448313" target="_blank" class="btn-green" style="display:flex;align-items:center;gap:8px">💬 WhatsApp</a>
+          <a href="mailto:bovidaeinvestment@gmail.com" class="btn-primary" style="display:flex;align-items:center;gap:8px">📧 Email</a>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon-wrap">📞</div>
+          <div>
+            <div class="contact-label">Phone / WhatsApp</div>
+            <div class="contact-val"><a href="tel:+263776448313" style="color:var(--cream);text-decoration:none">+263 77 644 8313</a></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon-wrap">📧</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-val"><a href="mailto:bovidaeinvestment@gmail.com" style="color:var(--cream);text-decoration:none">bovidaeinvestment@gmail.com</a></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon-wrap">📍</div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-val">Zimbabwe<br/><span style="font-size:.85rem;color:var(--text-muted)">(Exact address on request)</span></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon-wrap">🕐</div>
+          <div>
+            <div class="contact-label">Trading Hours</div>
+            <div class="contact-val">
+              <div class="hours-item"><span class="hours-day">Mon – Fri</span><span class="hours-time">7:00 AM – 6:00 PM</span></div>
+              <div class="hours-item"><span class="hours-day">Saturday</span><span class="hours-time">7:00 AM – 4:00 PM</span></div>
+              <div class="hours-item" style="border:none"><span class="hours-day">Sunday</span><span class="hours-time">8:00 AM – 1:00 PM</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social links -->
+        <p class="section-tag" style="margin-top:28px;margin-bottom:14px">Follow Us</p>
+        <div class="social-links">
+          <a class="social-btn" href="#" title="Facebook">📘</a>
+          <a class="social-btn" href="#" title="Instagram">📸</a>
+          <a class="social-btn" href="#" title="WhatsApp">💬</a>
+          <a class="social-btn" href="#" title="Twitter/X">🐦</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Enquiry form -->
+      <div>
+        <p class="section-tag" style="margin-bottom:6px">Send an Enquiry</p>
+        <p style="color:var(--text-muted);font-size:.9rem;margin-bottom:24px">Fill in the form and we'll get back to you promptly.</p>
+
+        <div id="formSuccess" style="display:none;background:rgba(74,140,42,.12);border:1px solid var(--green2);border-radius:8px;padding:24px;text-align:center;margin-bottom:20px">
+          <div style="font-size:2.5rem;margin-bottom:10px">✅</div>
+          <div style="font-family:'Cinzel',serif;color:var(--green2);font-size:1.1rem;margin-bottom:6px">Enquiry Sent!</div>
+          <p style="color:var(--text-muted);font-size:.9rem">Thank you! We will get back to you shortly.</p>
+          <button onclick="resetForm()" class="btn-outline" style="margin-top:16px">Send Another</button>
+        </div>
+
+        <form id="contactForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Full Name *</label>
+              <input class="form-input" id="cName" type="text" placeholder="Your full name" required/>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone / WhatsApp *</label>
+              <input class="form-input" id="cPhone" type="tel" placeholder="+263 00 000 0000" required/>
+            </div>
+          </div>
+          <div class="form-row-single form-group" style="margin-bottom:14px">
+            <label class="form-label">Email Address</label>
+            <input class="form-input" id="cEmail" type="email" placeholder="your@email.com"/>
+          </div>
+          <div class="form-row-single form-group" style="margin-bottom:14px">
+            <label class="form-label">I'm Interested In</label>
+            <select class="form-select" id="cInterest">
+              <option value="">Select a product or service</option>
+              <option>Goats</option>
+              <option>Sheep</option>
+              <option>Chickens</option>
+              <option>Cattle</option>
+              <option>Butchery / Meat</option>
+              <option>Grocery Shop</option>
+              <option>Bulk / Wholesale</option>
+              <option>Farm Visit</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row-single form-group" style="margin-bottom:20px">
+            <label class="form-label">Message</label>
+            <textarea class="form-textarea" id="cMessage" placeholder="Tell us what you need — quantities, budget, delivery requirements, etc." style="min-height:130px"></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;text-align:center">Send Enquiry →</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+function handleFormSubmit(e) {
+  e.preventDefault();
+  document.getElementById('contactForm').style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'block';
+  window.scrollTo({ top: document.getElementById('formSuccess').offsetTop - 100, behavior: 'smooth' });
+}
+function resetForm() {
+  document.getElementById('contactForm').reset();
+  document.getElementById('contactForm').style.display = 'block';
+  document.getElementById('formSuccess').style.display = 'none';
+}
+</script>
+</body>
+</html>
